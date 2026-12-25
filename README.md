@@ -88,6 +88,14 @@ Actively developed Windows 10/11 application for Windows and optional-app manage
 
 Open-source Windows 10/11 dashboard with tweak presets, app debloating, cleanup, system utilities, DNS management, app installation, and restore-point support. Tweaks include unapply actions; file cleanup and app removal should not be treated as fully reversible.
 
+### [Pulse](https://github.com/Sal-zinho/Pulse) `Beta`
+
+<!-- github-project-badges:start -->
+[![Last release](https://img.shields.io/github/release-date/Sal-zinho/Pulse?label=last%20release)](https://github.com/Sal-zinho/Pulse/releases/latest) [![Last commit](https://img.shields.io/github/last-commit/Sal-zinho/Pulse)](https://github.com/Sal-zinho/Pulse/commits) [![Contributors](https://img.shields.io/github/contributors/Sal-zinho/Pulse?label=contributors)](https://github.com/Sal-zinho/Pulse/graphs/contributors) [![GitHub stars](https://img.shields.io/github/stars/Sal-zinho/Pulse)](https://github.com/Sal-zinho/Pulse/stargazers)
+<!-- github-project-badges:end -->
+
+Free, open-source Windows utility, currently in beta, with reversible tweaks and real FPS measurement. It captures a baseline before applying changes and can restore it, so users can compare before-and-after performance instead of relying on tweak claims. Review each tweak before applying it, as with any optimizer.
+
 ### [Bloatynosy](https://github.com/builtbybel/Bloatynosy)
 
 <!-- github-project-badges:start -->
